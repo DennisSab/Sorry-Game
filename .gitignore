@@ -1,0 +1,9 @@
+# Build output
+out/
+*.class
+
+# IDE / OS files
+.idea/workspace.xml
+.idea/shelf/
+.DS_Store
+Thumbs.db
